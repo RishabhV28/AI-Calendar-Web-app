@@ -6,6 +6,7 @@ So far I've
 - Tested the api using Swagger UI
 - Added Google Auth
 - Working chat functionality using groq api
+- Functional tool calling
 
 
 
