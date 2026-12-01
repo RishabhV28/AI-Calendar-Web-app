@@ -40,3 +40,6 @@ def get_events_in_range(db: Session, user_id: int,start: datetime, end: datetime
         .order_by(Event.start_time)
         .all()
     )
+
+def get_event(db: Session, event_id: int, user_id: int):
+    return db.query(Event).filter(Event.id==event_id, Event.user_id==user_id).first()
