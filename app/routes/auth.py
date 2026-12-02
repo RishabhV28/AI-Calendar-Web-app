@@ -5,6 +5,7 @@ from app.database import get_db
 from app.models.user import User
 from app.config import settings
 from app.auth.jwt_handler import create_access_token
+from fastapi.responses import RedirectResponse
 
 router=APIRouter(prefix="/auth", tags=["auth"])
 
@@ -37,5 +38,5 @@ async def auth_callback(request: Request, db: Session=Depends(get_db)):
         db.refresh(user)
 
     jwt_token=create_access_token({"sub": str(user.id)})
-    return {"access_token": jwt_token, "token_type": "bearer"}
+    return RedirectResponse(f"{settings.FRONTEND_URL}/#token={jwt_token}")
 

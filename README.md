@@ -7,8 +7,8 @@ So far I've
 - Added Google Auth
 - Working chat functionality using groq api
 - Functional tool calling
-
+- Basic frontend functionality
 
 
 ## Tech stack
-[![My Skills](https://skillicons.dev/icons?i=js,ts,html,css,nodejs,express,python,github,fastapi,sqlite)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=js,ts,html,css,nodejs,express,python,github,fastapi,sqlite,react)](https://skillicons.dev)
