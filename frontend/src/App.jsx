@@ -143,7 +143,7 @@ export default function App() {
     return (
       <div className="login">
         <div>
-          <h1>Tell cally what's coming up.</h1>
+          <h1>Tell Caly what's coming up.</h1>
           <p>
             Type something like “dentist next Friday at 4pm” and it lands on your
             schedule. Move or delete events the same way.
@@ -171,7 +171,7 @@ export default function App() {
     <div className="shell">
       <main className="chat-pane">
         <header className="topbar">
-          <span className="brand">Cally</span>
+          <span className="brand">Caly</span>
           <button className="link" onClick={logout}>Sign out</button>
         </header>
 

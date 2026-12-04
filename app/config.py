@@ -8,6 +8,7 @@ class Settings(BaseSettings):
     LLM_BASE_URL: str
     LLM_MODEL: str
     FRONTEND_URL: str="http://localhost:5173"
+    DATABASE_URL: str="sqlite:///./scheduler.db"
 
     class Config:
         env_file =".env"
